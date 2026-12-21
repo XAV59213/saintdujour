@@ -4,3 +4,9 @@ home-assistant-frontend==20261028.5
 pytest-cov==7.1.0
 mypy==2.4.1
 ruff==0.17.4
+# home-assistant-bluetooth 2.0.0 ne requiert que habluetooth>=4.0. habluetooth
+# 10.0.0 a retiré util.recover_adapter, que pytest-homeassistant-custom-component
+# 0.13.375 patche encore. On garde les versions du dernier CI vert.
+habluetooth==7.3.0
+bluetooth-auto-recovery==1.6.4
+btsocket==0.3.0
