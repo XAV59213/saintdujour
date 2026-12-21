@@ -29,6 +29,10 @@
 Un composant personnalisé pour [Home Assistant](https://www.home-assistant.io), permettant d’afficher chaque jour le ou les saints célébrés selon le calendrier liturgique français.
 
 
+## 📸 Aperçu
+
+![Carte Lovelace Saints du Jour dans Home Assistant](docs/images/apercu-carte-saints-du-jour.png)
+
 ## 📦 Fonctionnalités
 
 - Affiche automatiquement le saint du jour (par exemple : « les Pierre et Paul » pour le 29 juin).
