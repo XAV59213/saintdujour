@@ -2,6 +2,8 @@
 
 ## Non publié
 
+- CI : épinglage de habluetooth 7.3.0 dans les dépendances de test (la 10.x casse la fixture Bluetooth de pytest-homeassistant-custom-component).
+
 ### Ajouté
 - Badge « GitHub Stars » cliquable (vers les stargazers) à la fin de la ligne des badges du README.
 
