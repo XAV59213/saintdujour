@@ -4,3 +4,4 @@ home-assistant-frontend==20261028.5
 pytest-cov==7.1.0
 mypy==2.4.1
 ruff==0.17.4
+habluetooth==7.3.0  # 10.x retire util.recover_adapter, patché par la fixture Bluetooth du plugin de test
